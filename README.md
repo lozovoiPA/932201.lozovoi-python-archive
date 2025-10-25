@@ -15,3 +15,4 @@
 * `python archive.py filename.zst --src directory\file1 file2 file3` - Запаковать файлы `file1`, `file2` и `file3` в архив `filename.zst` (используется сжатие Zstd). Родительская директория `directory` для файла `file1` в архиве не будет создана. 
 * `python archive.py filename.zst --src directory file2 file3 --dst directory2\pack -b` - Запаковать файлы `file2`, `file3` и директорию `directory` в архив `filename.zst`, создаваемый в директории `directory2\pack`. Вывести время запаковки.
 #### Скриншоты
+(/Скриншоты/1.png)
